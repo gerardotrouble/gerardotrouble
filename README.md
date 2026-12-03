@@ -10,7 +10,7 @@ Soy desarrollador **full stack**. Construyo interfaces con Angular y TypeScript,
 
 ## Stack y herramientas
 
-<img align="right" width="285" src="./stack-carga-marfil.gif" alt="Una vista de componente pasa de un esqueleto de carga a confirmar que recibió y renderizó sus datos.">
+<img align="right" width="34%" src="./stack-carga-marfil.gif" alt="Una vista de componente pasa de un esqueleto de carga a confirmar que recibió y renderizó sus datos.">
 
 **Front-end**
 
