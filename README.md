@@ -2,8 +2,6 @@
 
 Soy desarrollador **full stack**. Construyo interfaces con Angular y TypeScript, desarrollo APIs REST con Java y Spring Boot y modelo bases de datos SQL. Trabajo con una arquitectura modular para facilitar el mantenimiento de las aplicaciones.
 
-**Contacto** · [Correo electrónico](mailto:gerardosantillann@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gerardo-santillann/)
-
 ## Cómo trabajo
 
 - **Interfaces reutilizables.** Organizo las vistas en módulos y componentes, con atención a la accesibilidad.
@@ -12,17 +10,22 @@ Soy desarrollador **full stack**. Construyo interfaces con Angular y TypeScript,
 
 ## Stack y herramientas
 
+<img align="right" width="285" src="./stack-skeleton.gif" alt="Una vista de componente pasa de un esqueleto de carga a confirmar que recibió y renderizó sus datos.">
+
 **Front-end**
 
-![Angular](https://img.shields.io/badge/Angular-F0E9D7?style=flat-square&logo=angular&logoColor=DD0031&logoSize=auto) ![TypeScript](https://img.shields.io/badge/TypeScript-F0E9D7?style=flat-square&logo=typescript&logoSize=auto) ![JavaScript](https://img.shields.io/badge/JavaScript-30363D?style=flat-square&logo=javascript&logoSize=auto) ![HTML5](https://img.shields.io/badge/HTML5-F0E9D7?style=flat-square&logo=html5&logoSize=auto) ![CSS](https://img.shields.io/badge/CSS-F0E9D7?style=flat-square&logo=css&logoColor=663399&logoSize=auto) ![Sass](https://img.shields.io/badge/Sass-F0E9D7?style=flat-square&logo=sass&logoSize=auto)
+<img src="https://cdn.simpleicons.org/angular/DD0031" width="17" height="17" alt="">&nbsp;Angular&emsp; <img src="https://cdn.simpleicons.org/typescript/3178C6" width="17" height="17" alt="">&nbsp;TypeScript&emsp; <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="17" height="17" alt="">&nbsp;JavaScript&emsp; <img src="https://cdn.simpleicons.org/html5/E34F26" width="17" height="17" alt="">&nbsp;HTML5<br>
+<img src="https://cdn.simpleicons.org/css/663399" width="17" height="17" alt="">&nbsp;CSS&emsp; <img src="https://cdn.simpleicons.org/sass/CC6699" width="17" height="17" alt="">&nbsp;Sass&emsp; <img src="https://cdn.simpleicons.org/bootstrap/7952B3" width="17" height="17" alt="">&nbsp;Bootstrap&emsp; <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="17" height="17" alt="">&nbsp;Tailwind&nbsp;CSS
 
 **Back-end y datos**
 
-![Java](https://img.shields.io/badge/Java-30363D?style=flat-square&logo=openjdk&logoSize=auto) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-F0E9D7?style=flat-square&logo=springboot&logoSize=auto) ![Laravel](https://img.shields.io/badge/Laravel-F0E9D7?style=flat-square&logo=laravel&logoSize=auto) ![APIs REST](https://img.shields.io/badge/APIs%20REST-30363D?style=flat-square&logo=openapiinitiative&logoSize=auto) ![SQL](https://img.shields.io/badge/SQL-F0E9D7?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA3N0I2IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48ZWxsaXBzZSBjeD0iMTIiIGN5PSI1IiByeD0iOCIgcnk9IjMiLz48cGF0aCBkPSJNNCA1djE0YzAgMS43IDMuNiAzIDggM3M4LTEuMyA4LTNWNU00IDEyYzAgMS43IDMuNiAzIDggM3M4LTEuMyA4LTMiLz48L2c%2BPC9zdmc%2B&logoSize=auto)
+<img src="https://cdn.simpleicons.org/openjdk/909487" width="17" height="17" alt="">&nbsp;Java&emsp; <img src="https://cdn.simpleicons.org/springboot/6DB33F" width="17" height="17" alt="">&nbsp;Spring&nbsp;Boot&emsp; <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="17" height="17" alt="">&nbsp;Node.js&emsp; <img src="https://cdn.simpleicons.org/nestjs/E0234E" width="17" height="17" alt="">&nbsp;NestJS<br>
+<img src="https://cdn.simpleicons.org/laravel/FF2D20" width="17" height="17" alt="">&nbsp;Laravel&emsp; <img src="https://cdn.simpleicons.org/openapiinitiative/6BA539" width="17" height="17" alt="">&nbsp;APIs&nbsp;REST&emsp; <img src="./stack-sql.png" width="17" height="17" alt="">&nbsp;SQL
 
 **Herramientas**
 
-![Git](https://img.shields.io/badge/Git-F0E9D7?style=flat-square&logo=git&logoSize=auto) ![Docker](https://img.shields.io/badge/Docker-F0E9D7?style=flat-square&logo=docker&logoSize=auto) ![Swagger](https://img.shields.io/badge/Swagger-30363D?style=flat-square&logo=swagger&logoSize=auto) ![Postman](https://img.shields.io/badge/Postman-F0E9D7?style=flat-square&logo=postman&logoSize=auto)
+<img src="https://cdn.simpleicons.org/git/F05032" width="17" height="17" alt="">&nbsp;Git&emsp; <img src="https://cdn.simpleicons.org/docker/2496ED" width="17" height="17" alt="">&nbsp;Docker&emsp; <img src="https://cdn.simpleicons.org/swagger/85A41D" width="17" height="17" alt="">&nbsp;Swagger<br>
+<img src="https://cdn.simpleicons.org/postman/FF6C37" width="17" height="17" alt="">&nbsp;Postman&emsp; <img src="https://cdn.simpleicons.org/jira/2580F7" width="17" height="17" alt="">&nbsp;Jira&emsp; <img src="https://cdn.simpleicons.org/trello/008EF5" width="17" height="17" alt="">&nbsp;Trello
 
 ## Trayectoria
 
