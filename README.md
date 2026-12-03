@@ -10,7 +10,7 @@ Soy desarrollador **full stack**. Construyo interfaces con Angular y TypeScript,
 
 ## Stack y herramientas
 
-<img align="right" width="285" src="./stack-skeleton.gif" alt="Una vista de componente pasa de un esqueleto de carga a confirmar que recibió y renderizó sus datos.">
+<img align="right" width="285" src="./stack-carga-marfil.gif" alt="Una vista de componente pasa de un esqueleto de carga a confirmar que recibió y renderizó sus datos.">
 
 **Front-end**
 
@@ -28,6 +28,10 @@ Soy desarrollador **full stack**. Construyo interfaces con Angular y TypeScript,
 <img src="https://cdn.simpleicons.org/postman/FF6C37" width="17" height="17" alt="">&nbsp;Postman&emsp; <img src="https://cdn.simpleicons.org/jira/2580F7" width="17" height="17" alt="">&nbsp;Jira&emsp; <img src="https://cdn.simpleicons.org/trello/008EF5" width="17" height="17" alt="">&nbsp;Trello
 
 ## Trayectoria
+
+<p align="center">
+  <img src="./trayectoria-marfil.gif" width="740" alt="Línea de tiempo animada que recorre las cuatro etapas profesionales, desde 2019 hasta el presente.">
+</p>
 
 - **Freelance · Desarrollador full stack** · 2025–presente. Aplicaciones con Angular, APIs REST con Spring Boot y pruebas unitarias.
 - **Upton4ver · Desarrollador full stack** · febrero de 2024–marzo de 2025. Plataformas transaccionales de moda, interfaces con enfoque en accesibilidad e integración de APIs.
